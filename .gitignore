@@ -1,0 +1,9 @@
+# never commit game files, generated C, builds or downloads
+gen/
+build/
+work/
+.venv/
+third_party/
+*.iso
+__pycache__/
+private/
