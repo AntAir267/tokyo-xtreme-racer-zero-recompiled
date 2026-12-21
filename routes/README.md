@@ -13,6 +13,8 @@ test PCs.
   Cross (4100) -> QUICK RACE,
   Cross through BASE / COURSE SELECT (C1) / SHIFT ASSIST, then holds Cross from 5400: countdown,
   the battle (SP gauges), result (DRAW: no steering), RESULT MENU, replay.
+- partsshop.txt (PS2_VCLOCK=1): newgame to MODE SELECT, QUEST (4100), GARAGE, Right x3 to PARTS SHOP,
+  POWER UP TUNE, ENGINE: the level list is up by ~6100. Used to check TXR0_ALL_PARTS.
 - battle_probe.txt: drive.txt plus taps of circle, triangle, r1, r2, l1, l2 (3 each, 300 apart) to find the
   headlight flash; found only a camera switch. Kept as the record.
 
@@ -24,3 +26,6 @@ does and checks grip, engine wear and the wear tier bit for bit against the game
 (docs/wear.md, from Nichita's research), using the PS2 FPU's rounding (`--nearest` for IEEE, for
 comparison). `--json` for machine output. Exit 0 pass, 1 a check failed, 2 bad input. Capture with
 the TXR0_* switches off. Unit tests: `python3 -m unittest tests.test_wearcheck` from the top folder.
+
+tests/route_frames.sh ROUTE FRAMES EVERY [ENV=VAL...] dumps PNG frames of a route to work/frames, for
+writing new routes.

@@ -72,7 +72,8 @@ they are car+0x6C / +0x70, since the spec block is copied to car+0x28.
   - `TXR0_NO_ENGINE_WEAR=1`: the 30000.0f engine divisor and clamp become 1e9f.
   - `TXR0_ALL_PARTS=1`: each shop progress load reads 0xFF, so the shop's own clamp gives every
     category its cap. The saved progress bytes are never written, since the write-up shows that
-    breaks the save's check.
+    breaks the save's check. [verified: routes/partsshop.txt on a new save, ENGINE offers levels
+    1-3 with the switch off and 1-7 (the cap) with it on; the switch logs only when the shop opens]
 - **Names**: the functions and fields above keep the write-up's meanings in our notes:
   - 0x15E210 wear setup, 0x15E910 wear update, 0x182D60 distance step, 0x212600 parts-shop caps;
   - car+0x7E8 session metres, +0x3B4 / +0x3B8 engine wear and its cap, +0x394.. base grip,

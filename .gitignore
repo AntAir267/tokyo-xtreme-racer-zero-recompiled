@@ -1,6 +1,7 @@
 # never commit game files, generated C, builds or downloads
 gen/
 build/
+build-gsvk/
 work/
 .venv/
 third_party/

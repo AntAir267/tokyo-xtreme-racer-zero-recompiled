@@ -52,8 +52,8 @@ interpreter), DMA, the vector units (an interpreter) and the GS graphics chip (a
 rasteriser), presented through SDL3 and Vulkan. This repository holds only the game's part:
 game/ (what the toolkit needs to know, the console output and movie player patches, and the
 optional switches),
-config/ (translator settings), routes/ (scripted pad routes for tests), tests/ (the wear physics
-check), docs/ (the wear research and our checks) and tools/ (helpers for studying
+config/ (translator settings), routes/ (scripted pad routes for tests), tests/ (test scripts,
+including the wear physics check), docs/ (the wear research and our checks) and tools/ (helpers for studying
 the game with Ghidra, and wearcheck.py).
 
 ## Not affiliated
