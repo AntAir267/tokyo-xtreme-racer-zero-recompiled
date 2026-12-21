@@ -15,3 +15,12 @@ test PCs.
   the battle (SP gauges), result (DRAW: no steering), RESULT MENU, replay.
 - battle_probe.txt: drive.txt plus taps of circle, triangle, r1, r2, l1, l2 (3 each, 300 apart) to find the
   headlight flash; found only a camera switch. Kept as the record.
+
+## Wear physics check (tests/wearcheck.sh)
+
+quickrace.txt with RAM dumps at VBLANK 5600-8500 (tests/race_ramdump.sh), then
+`python3 tools/wearcheck.py ELF work/ramdump/ram_*.bin`. It finds the player car the way the game
+does and checks grip, engine wear and the wear tier bit for bit against the game's formulas
+(docs/wear.md, from Nichita's research), using the PS2 FPU's rounding (`--nearest` for IEEE, for
+comparison). `--json` for machine output. Exit 0 pass, 1 a check failed, 2 bad input. Capture with
+the TXR0_* switches off. Unit tests: `python3 -m unittest tests.test_wearcheck` from the top folder.

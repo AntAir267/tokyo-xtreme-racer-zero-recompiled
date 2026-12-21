@@ -3,6 +3,36 @@
 #include "kernel.h"
 #include "movie.h"
 
+static int read_switch(const char *name) {
+    const char *value = getenv(name);
+    if (!value || strcmp(value, "1") != 0) return 0;
+    LOG("[game] %s enabled", name);
+    return 1;
+}
+
+/* Wear and shop patches from Nichita (Voccccc), evidence/wear-and-parts.md (CC0).
+   v1 -> f1 is both the engine clamp threshold and divisor [verified: dis_15e910.txt]. */
+void hook_no_engine_wear(CPU *c) {
+    static int enabled = -1;
+    if (enabled < 0) enabled = read_switch("TXR0_NO_ENGINE_WEAR");
+    if (enabled) c->r[3].d[0] = 0x4e6e6b28;  /* 1e9f */
+}
+
+/* Each wheel loads its own 10000.0f divisor into v1 [verified: dis_15e910.txt]. */
+void hook_no_tire_wear(CPU *c) {
+    static int enabled = -1;
+    if (enabled < 0) enabled = read_switch("TXR0_NO_TIRE_WEAR");
+    if (enabled) c->r[3].d[0] = 0x4e6e6b28;  /* 1e9f */
+}
+
+/* Change only the loaded a0. The shop clamps its copy [verified: dis_212600.txt].
+   The progress bytes at 0x37fd64 belong to the save (wear-and-parts.md §2). */
+void hook_all_parts(CPU *c) {
+    static int enabled = -1;
+    if (enabled < 0) enabled = read_switch("TXR0_ALL_PARTS");
+    if (enabled) c->r[4].d[0] = 0xff;
+}
+
 /* 0x10cbc0 is the game's write() for the console (fd 1 and 2), which sends text to a debug
    station over DECI2 and waits for it [verified: decompile 0x10cbc0 -> 0x10dbe0, syscall 0x7c].
    No station exists here: print to our log and return the length. Other fds go on as normal. */

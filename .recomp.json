@@ -12,5 +12,5 @@
   "approach": "Static recompilation of the PS2 game program (EE, R5900) to C with the AntStation Toolkit, on its stand-ins for the PS2 kernel, I/O processor (the game's own sound modules on an R3000 interpreter), vector units and GS; the translation is made on the player's computer from their own disc image",
   "maintainers": [{ "name": "AntAir267", "link": "https://github.com/AntAir267" }],
   "help": ["Playing it with a controller and reporting bugs", "A GPU renderer for the GS"],
-  "notes": "Parked, unfinished starter work, tested with scripted input only: menus, the car shop with 3D cars, Quest mode driving on C1 and Quick Race battles, with sound. Graphics are drawn by the CPU; no options menu yet."
+  "notes": "Parked, unfinished starter work, tested with scripted input only: menus, the car shop with 3D cars, Quest mode driving on C1 and Quick Race battles, with sound. Graphics are drawn by the CPU; no options menu yet; optional wear and parts switches from Nichita's research (Voccccc)."
 }
