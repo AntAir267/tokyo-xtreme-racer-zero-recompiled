@@ -1,4 +1,4 @@
-/* Tokyo Xtreme Racer Zero (NTSC-U SLUS-20189) on ps2box: what the toolkit needs to know. */
+/* Tokyo Xtreme Racer Zero (NTSC-U SLUS-20189) on the AntStation Toolkit: what the toolkit needs to know. */
 #include "game.h"
 
 /* IOP modules run as real R3000 code on the toolkit's IOP core (Genki's sound driver and the Sony

@@ -3,14 +3,27 @@
   "game": "Tokyo Xtreme Racer Zero",
   "system": "PlayStation 2",
   "type": "recomp",
-  "original": { "revision": "USA, SLUS-20189", "sha256": "cbf3df9e60ab9b6c14f63e2d268e75bee57eb85e56f8a32cace32409943ecc73" },
+  "original": {
+    "revision": "USA, SLUS-20189",
+    "sha256": "cbf3df9e60ab9b6c14f63e2d268e75bee57eb85e56f8a32cace32409943ecc73"
+  },
   "project": "Tokyo Xtreme Racer Zero: Recompiled",
   "status": "paused",
   "started": "2026-11-06",
-  "targets": ["Linux"],
+  "targets": [
+    "Linux"
+  ],
   "toolchain": "AntStation",
   "approach": "Static recompilation of the PS2 game program (EE, R5900) to C with the AntStation Toolkit, on its stand-ins for the PS2 kernel, I/O processor (the game's own sound modules on an R3000 interpreter), vector units and GS; the translation is made on the player's computer from their own disc image",
-  "maintainers": [{ "name": "AntAir267", "link": "https://github.com/AntAir267" }],
-  "help": ["Playing it with a controller and reporting bugs", "A GPU renderer for the GS"],
-  "notes": "Parked, unfinished starter work, tested with scripted input only: menus, the car shop with 3D cars, Quest mode driving on C1 and Quick Race battles, with sound. Graphics are drawn by the CPU; no options menu yet; optional wear and parts switches from Nichita's research (Voccccc)."
+  "maintainers": [
+    {
+      "name": "AntAir267",
+      "link": "https://github.com/AntAir267"
+    }
+  ],
+  "help": [
+    "Playing it with a controller and reporting bugs",
+    "Testing the opt-in Vulkan GS (PS2_GS=vk) on more GPUs"
+  ],
+  "notes": "Unfinished starter work, tested with scripted input only: menus, the car shop with 3D cars, Quest mode driving on C1 and Quick Race battles, with sound. The CPU draws by default; an opt-in Vulkan GS (PS2_GS=vk, AntStation v0.11.0) matches it exactly in check mode but isn't faster yet. No options menu yet; optional wear and parts switches from Nichita's research (Voccccc)."
 }

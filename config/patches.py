@@ -1,4 +1,4 @@
-# Tokyo Xtreme Racer Zero: where the port changes the game's code (ps2box tools/eec.py).
+# Tokyo Xtreme Racer Zero: where the port changes the game's code (the AntStation Toolkit's tools/eec.py).
 # Address -> C at entry or after an instruction. HOOKS are the prototypes (gen/funcs.h). Each
 # hook is documented where game/hooks.c defines it.
 PATCH_ENTRY = {

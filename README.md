@@ -39,7 +39,7 @@ The wear switches affect every car in the race, rivals too, as the original chea
 
 ## Building
 
-See BUILDING.md: your own disc image, the AntStation Toolkit at its tag v0.8.0
+See BUILDING.md: your own disc image, the AntStation Toolkit at its tag v0.11.0
 (https://github.com/AntAir267/AntStation), clang, Python 3, SDL3, Vulkan and FFmpeg's libavcodec.
 Linux on x86-64 only.
 

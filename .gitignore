@@ -8,3 +8,4 @@ third_party/
 *.iso
 __pycache__/
 private/
+build-gsvk-small/
