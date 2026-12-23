@@ -39,7 +39,8 @@ points below.
 
   The game updates wear before it advances the distance counter in the same frame. A dump
   therefore shows the counter 0-1 m ahead of the distance the wear was computed from. Grip reads
-  2× base early in the race, as the write-up says (here until somewhere between 230 and 285 m).
+  2× base early in the race, as the write-up says (here until somewhere between 230 and 285 m). The reason: the game doubles
+  grip while it drives the car itself (docs/game-data.md).
   With IEEE round-to-nearest instead, 3 of the 7 dumps fail, so the check really does test the
   port's float handling.
 

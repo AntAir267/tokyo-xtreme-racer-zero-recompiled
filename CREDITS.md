@@ -35,6 +35,39 @@ Nichita's write-up itself credits **Jahhoo**, whose Japanese
 [playthrough article](https://jahhoo.ldblog.jp/archives/36430937.html) (2024) first noticed
 that cars wear noticeably after about 30 km of driving in one in-game day.
 
+## PipeKnight: the wide camera, the dashboard digits and the trigger pedals
+
+**A big thank you to [PipeKnight](https://github.com/PipeKnight)**, whose own
+[Tokyo Xtreme Racer Zero project](https://github.com/PipeKnight/tokyo-xtreme-racer-zero) brought the
+game to Windows, Linux and macOS first. If you want to play it today, start there. Three things
+here come from it:
+
+- **The wide race camera** (`TXR0_WIDE`): how to find the game's camera in memory, which value
+  widens it, and how to tell the 2D gauges from the 3D picture so they keep their shape.
+- **Whole dashboard digits** (`TXR0_HUD`): why the speed and odometer digits lose their horizontal
+  strokes, and how to recognise and fix exactly those sprites.
+- **Trigger pedals** (`PADS_PEDALS`, in the AntStation Toolkit): the right and left triggers as a
+  pressure-sensitive throttle and brake, with L2 and R2 moved to Back + bumper.
+
+game/enhance.c is a port to C of its wide-camera and txrz-hud patches (commit 8250e21, v0.1.16),
+used under the MIT licence: Copyright (c) 2026 PipeKnight, Samir Nuri and exoteric33. The licence text is in
+LICENSES/LICENSE.pipeknight-txrz. PipeKnight's project is built on exoteric33's
+[ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp), and credits the
+[PCSX2 widescreen patch collection](https://github.com/PCSX2/pcsx2_patches) for background on the camera.
+
+## tofuman0: the car and rival data, and Tokyo Xtreme Racer 2
+
+**A big thank you to [tofuman0](https://github.com/tofuman0)** (Tofuman), who has taken this series
+apart for years:
+
+- the [TXR0 Car Data](https://github.com/tofuman0/TXR0-Car-Data) and
+  [TXR0 Rival Data](https://github.com/tofuman0/TXR0-Rival-Data) editors mapped the game's 169 cars and
+  400 rivals field by field. tools/gamedata.py and docs/game-data.md use their layouts and names; the
+  reader is our own code;
+- the [Tokyo Xtreme Racer 2 documentation](https://github.com/tofuman0/txr2-documentation), from
+  their [native port of TXR2](https://github.com/tofuman0/TXR2-Port-Distribution), explained rules
+  the two games share. It solved the doubled grip we had measured in TXR0 but couldn't explain.
+
 ## Everyone else
 
 - The game is by Genki, published in the USA by Crave Entertainment. This project is not

@@ -6,7 +6,8 @@ today, tested with scripted input only:
 
 - boots through the logo movies (played natively) to the title screen and the menus;
 - the car shop and BUY CAR with the 3D car, name entry and number plates (the memory card is a
-  folder; saving hasn't been tried);
+  folder);
+- saving in the garage and continuing from it after a restart;
 - Quest mode: leaving the garage and driving on the C1 loop with the full HUD;
 - Quick Race: a full battle against a rival (countdown, SP gauges, result, replay);
 - sound and music, from the game's own sound driver.
@@ -25,6 +26,26 @@ worked out by **Nichita ([Voccccc](https://github.com/Voccccc))** in their
 work for its wear physics check, the optional switches below and its notes. The write-up is in
 docs/research/, and what we checked is in docs/wear.md. See CREDITS.md. Thank you, Nichita!
 
+## Thanks to PipeKnight and tofuman0
+
+The wide camera, the dashboard digit fix and the trigger pedals come from
+**[PipeKnight](https://github.com/PipeKnight/tokyo-xtreme-racer-zero)**, whose project already runs this
+game on Windows: if you want to play it today, start there. The car and rival tables were mapped by
+**[tofuman0](https://github.com/tofuman0)**, whose Tokyo Xtreme Racer 2 research also explained rules
+the two games share (docs/game-data.md). See CREDITS.md. Thank you both!
+
+## Picture and control switches (from PipeKnight's project)
+
+All off by default:
+
+- `TXR0_WIDE=16:9` (or `21:9`, any shape up to `32:9`, or `auto` for the window's): the race camera
+  shows more to the left and right, and the gauges keep their shape. `PS2_WINDOW=1920x1080` sets the
+  window, `PS2_FULLSCREEN=1` fills the screen.
+- `TXR0_HUD=1`: the speed, odometer and small dashboard text keep all their strokes.
+- `PADS_PEDALS=1`: the right trigger is the throttle and the left the brake, as hard as you pull
+  them: the game counts a light press of the PS2's buttons as full, so the port spreads its range over
+  the trigger's whole travel. L2 and R2 move to Back + LB / RB; a tap on Back is still Select.
+
 ## Optional switches (Nichita's cheats, built in)
 
 All are off by default, so the game plays exactly as the original. Set any of them to `1`
@@ -39,7 +60,7 @@ The wear switches affect every car in the race, rivals too, as the original chea
 
 ## Building
 
-See BUILDING.md: your own disc image, the AntStation Toolkit at its tag v0.11.0
+See BUILDING.md: your own disc image, the AntStation Toolkit at its tag v0.13.0
 (https://github.com/AntAir267/AntStation), clang, Python 3, SDL3, Vulkan and FFmpeg's libavcodec.
 Linux on x86-64 only.
 
@@ -54,7 +75,8 @@ game/ (what the toolkit needs to know, the console output and movie player patch
 optional switches),
 config/ (translator settings), routes/ (scripted pad routes for tests), tests/ (test scripts,
 including the wear physics check), docs/ (the wear research and our checks) and tools/ (helpers for studying
-the game with Ghidra, and wearcheck.py).
+the game with Ghidra, wearcheck.py, and gamedata.py, which reads the car and rival tables from
+your own disc; docs/game-data.md).
 
 ## Not affiliated
 

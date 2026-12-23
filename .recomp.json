@@ -25,5 +25,5 @@
     "Playing it with a controller and reporting bugs",
     "Testing the opt-in Vulkan GS (PS2_GS=vk) on more GPUs"
   ],
-  "notes": "Unfinished starter work, tested with scripted input only: menus, the car shop with 3D cars, Quest mode driving on C1 and Quick Race battles, with sound. The CPU draws by default; an opt-in Vulkan GS (PS2_GS=vk, AntStation v0.11.0) matches it exactly in check mode but isn't faster yet. No options menu yet; optional wear and parts switches from Nichita's research (Voccccc)."
+  "notes": "Unfinished starter work, tested with scripted input only: menus, the car shop with 3D cars, Quest mode driving on C1 and Quick Race battles, with sound; saving and loading work. The CPU draws by default; an opt-in Vulkan GS (PS2_GS=vk) matches it exactly in check mode but isn't faster yet. Optional wide camera, clearer dashboard text and trigger pedals (after PipeKnight), wear and parts switches (after Nichita/Voccccc), and tools to read the car and rival tables (after tofuman0). No options menu yet."
 }

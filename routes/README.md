@@ -15,6 +15,10 @@ test PCs.
   the battle (SP gauges), result (DRAW: no steering), RESULT MENU, replay.
 - partsshop.txt (PS2_VCLOCK=1): newgame to MODE SELECT, QUEST (4100), GARAGE, Right x3 to PARTS SHOP,
   POWER UP TUNE, ENGINE: the level list is up by ~6100. Used to check TXR0_ALL_PARTS.
+- save.txt, load.txt (tests/saveload.sh, on a throwaway card): newgame to the Quest garage, SYSTEM,
+  SAVE GAME FILE, Yes (SAVE COMPLETE ~5400); then a new boot, QUEST, CONTINUE, the garage and out onto C1
+  (~3300). The way through the SYSTEM menu follows PipeKnight's test route.
+- quickrace_grid.txt: quickrace.txt without the throttle, for driving by PS2_VPADS (tests/enhance_frames.sh).
 - battle_probe.txt: drive.txt plus taps of circle, triangle, r1, r2, l1, l2 (3 each, 300 apart) to find the
   headlight flash; found only a camera switch. Kept as the record.
 

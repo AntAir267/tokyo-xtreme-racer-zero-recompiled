@@ -21,7 +21,7 @@ cbf3df9e60ab9b6c14f63e2d268e75bee57eb85e56f8a32cace32409943ecc73.
 
 ## 2. The AntStation Toolkit
 
-    git clone --branch v0.11.0 --recurse-submodules https://github.com/AntAir267/AntStation third_party/antstation
+    git clone --branch v0.13.0 --recurse-submodules https://github.com/AntAir267/AntStation third_party/antstation
     cd third_party/antstation
     python3 -m venv .venv && .venv/bin/pip install rabbitizer==1.16.2
 

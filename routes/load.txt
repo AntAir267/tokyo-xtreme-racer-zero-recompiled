@@ -1,0 +1,1 @@
+600:start:8,900:cross:8,1200:cross:8,1500:start:8,1800:cross:8,2100:cross:8,2400:cross:8,2700:cross:8,3000:cross:8
