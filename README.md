@@ -1,6 +1,6 @@
 # Tokyo Xtreme Racer Zero: Recompiled
 
-**Parked, unfinished starter work.** The PS2's Tokyo Xtreme Racer Zero (USA), translated from its
+**In progress, and not ready to play yet.** The PS2's Tokyo Xtreme Racer Zero (USA), translated from its
 original code into C and rebuilt as a native Linux program on the AntStation Toolkit. What works
 today, tested with scripted input only:
 
@@ -12,7 +12,7 @@ today, tested with scripted input only:
 - Quick Race: a full battle against a rival (countdown, SP gauges, result, replay);
 - sound and music, from the game's own sound driver.
 
-Not maintained right now: contributions are welcome, but there is no support. Nobody has played
+Contributions are welcome, but there is no support yet. Nobody has played
 it with a real controller yet, the graphics are drawn by the CPU (it can be slow), there is no
 options menu, and nothing is optimised.
 
