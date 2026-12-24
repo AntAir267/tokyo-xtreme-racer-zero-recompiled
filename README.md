@@ -60,7 +60,7 @@ The wear switches affect every car in the race, rivals too, as the original chea
 
 ## Building
 
-See BUILDING.md: your own disc image, the AntStation Toolkit at its tag v0.13.0
+See BUILDING.md: your own disc image, the AntStation Toolkit at its tag v0.15.0
 (https://github.com/AntAir267/AntStation), clang, Python 3, SDL3, Vulkan and FFmpeg's libavcodec.
 Linux on x86-64 only.
 
@@ -69,8 +69,9 @@ Linux on x86-64 only.
 The game's program (SLUS_201.89) is translated by AntStation's EE translator into C on your
 computer, one C function per function of the original, and linked with AntStation's runtime: a
 stand-in for the PS2's kernel, its I/O processor (the game's own sound modules run on an R3000
-interpreter), DMA, the vector units (an interpreter) and the GS graphics chip (a software
-rasteriser), presented through SDL3 and Vulkan. This repository holds only the game's part:
+interpreter), DMA, the vector units (their programs are translated into C too) and the GS
+graphics chip (drawn by the CPU, or by the graphics card with `PS2_GS=vk`, which is new and
+experimental), presented through SDL3 and Vulkan. This repository holds only the game's part:
 game/ (what the toolkit needs to know, the console output and movie player patches, and the
 optional switches),
 config/ (translator settings), routes/ (scripted pad routes for tests), tests/ (test scripts,

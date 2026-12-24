@@ -41,3 +41,12 @@ HOOKS = [
 # The ELF's one code+data section has no name: EE code stops here, then VU micro code and data
 # follow [verified: disassembly, DESIGN.md "Translator"].
 CODE_END = 0x25ca48
+
+# VU1 programs: the first MPG code of each upload packet (AntStation's tools/vuc.py turns them into C).
+# This ELF has no overlay table naming them. [verified: vuc.py --find; three packets from VU1 address 0,
+# right after the code, 2023 + 304 + 925 instruction pairs]
+VU1_MPG = [0x25ca8c, 0x260a0c, 0x2613ac]
+
+# addresses in those programs that the toolkit's schedule doesn't find by itself, by program hash (AntStation's
+# PS2_GS_STATS=1 prints them as "vu1 unscheduled")
+VU1_ENTRIES = {0x52488e731a936ca6: [0x1e8]}

@@ -6,7 +6,7 @@ from scratch on a fresh machine, so expect to adjust them. You need:
 - your own disc image of Tokyo Xtreme Racer Zero, USA (SLUS-20189);
 - clang (the build uses clang-20 by default; `make CC=clang` for another version), make;
 - Python 3 for the translator, with rabbitizer 1.16.2;
-- SDL3 (built from source), the Vulkan headers and loader, FFmpeg's libavcodec and libavutil
+- SDL3 (built from source), the Vulkan headers and loader, `glslangValidator` (it compiles the toolkit's shaders), FFmpeg's libavcodec and libavutil
   (development packages), pkg-config.
 
 ## 1. The game files
@@ -21,7 +21,7 @@ cbf3df9e60ab9b6c14f63e2d268e75bee57eb85e56f8a32cace32409943ecc73.
 
 ## 2. The AntStation Toolkit
 
-    git clone --branch v0.13.0 --recurse-submodules https://github.com/AntAir267/AntStation third_party/antstation
+    git clone --branch v0.15.0 --recurse-submodules https://github.com/AntAir267/AntStation third_party/antstation
     cd third_party/antstation
     python3 -m venv .venv && .venv/bin/pip install rabbitizer==1.16.2
 
@@ -44,3 +44,6 @@ the folder ~/.local/share/txr0-native/memcard. Useful switches: `--skip-movies`,
 `--frames N`, `--dump DIR` (PNG frames); environment variables for tests are described in the
 AntStation Toolkit's sources (PS2_PAD_SCRIPT for scripted pads, PS2_VCLOCK=1 for a repeatable clock;
 routes/ has examples).
+
+`PS2_GS=vk ./build/txr0` draws the PS2's graphics on the graphics card instead of the CPU. It is new
+and experimental, and about twice as fast in the race on the cards we timed.
