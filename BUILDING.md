@@ -46,4 +46,5 @@ AntStation Toolkit's sources (PS2_PAD_SCRIPT for scripted pads, PS2_VCLOCK=1 for
 routes/ has examples).
 
 `PS2_GS=vk ./build/txr0` draws the PS2's graphics on the graphics card instead of the CPU. It is new
-and experimental, and about twice as fast in the race on the cards we timed.
+and experimental. In the race it was faster on every card we timed, from a little to about twice as
+fast; on a slower one the title and menus were slower than with the CPU.
