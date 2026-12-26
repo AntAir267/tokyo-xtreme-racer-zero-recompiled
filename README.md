@@ -1,19 +1,22 @@
 # Tokyo Xtreme Racer Zero: Recompiled
 
-**In progress, and not ready to play yet.** The PS2's Tokyo Xtreme Racer Zero (USA), translated from its
-original code into C and rebuilt as a native Linux program on the AntStation Toolkit. What works
-today, tested with scripted input only:
+> **We're now helping [PipeKnight's port](https://github.com/PipeKnight/tokyo-xtreme-racer-zero) instead.** It runs on
+> Windows, Linux and Mac, has easy downloads and is much faster than this one. If you want to play the game, or help with it,
+> please go there. This version is no longer being worked on. The code and notes stay here for anyone who finds them useful.
+
+This is the PS2's Tokyo Xtreme Racer Zero (USA), translated from its original code into C and rebuilt as a
+native Linux program on the AntStation Toolkit. It was never finished. What works, tested with scripted
+input only:
 
 - boots through the logo movies (played natively) to the title screen and the menus;
 - the car shop and BUY CAR with the 3D car, name entry and number plates (the memory card is a
   folder);
 - saving in the garage and continuing from it after a restart;
 - Quest mode: leaving the garage and driving on the C1 loop with the full HUD;
-- Quick Race: a full battle against a rival (countdown, SP gauges, result, replay);
+- Quick Race: a full battle against a rival (countdown, SP gauges, result). The replay is untested;
 - sound and music, from the game's own sound driver.
 
-Contributions are welcome, but there is no support yet. Nobody has played
-it with a real controller yet, the graphics are drawn by the CPU (it can be slow), there is no
+There is no support. Nobody has played it with a real controller, the graphics are drawn by the CPU (it can be slow), there is no
 options menu, and nothing is optimised.
 
 None of the game is included. You need your own disc image of the game: USA, SLUS-20189.
@@ -29,8 +32,8 @@ docs/research/, and what we checked is in docs/wear.md. See CREDITS.md. Thank yo
 ## Thanks to PipeKnight and tofuman0
 
 The wide camera, the dashboard digit fix and the trigger pedals come from
-**[PipeKnight](https://github.com/PipeKnight/tokyo-xtreme-racer-zero)**, whose project already runs this
-game on Windows: if you want to play it today, start there. The car and rival tables were mapped by
+**[PipeKnight](https://github.com/PipeKnight/tokyo-xtreme-racer-zero)**, whose port is the one to
+play. The car and rival tables were mapped by
 **[tofuman0](https://github.com/tofuman0)**, whose Tokyo Xtreme Racer 2 research also explained rules
 the two games share (docs/game-data.md). See CREDITS.md. Thank you both!
 

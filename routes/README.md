@@ -12,7 +12,8 @@ test PCs.
 - quickrace.txt (needs PS2_VCLOCK=1, AntStation v0.5.4+): newgame to MODE SELECT (~4000), Right (4050),
   Cross (4100) -> QUICK RACE,
   Cross through BASE / COURSE SELECT (C1) / SHIFT ASSIST, then holds Cross from 5400: countdown,
-  the battle (SP gauges), result (DRAW: no steering), RESULT MENU, replay.
+  the battle (SP gauges), result (DRAW: no steering), RESULT MENU, then
+  the game's AUTO PILOT scene. It never chooses Replay.
 - partsshop.txt (PS2_VCLOCK=1): newgame to MODE SELECT, QUEST (4100), GARAGE, Right x3 to PARTS SHOP,
   POWER UP TUNE, ENGINE: the level list is up by ~6100. Used to check TXR0_ALL_PARTS.
 - save.txt, load.txt (tests/saveload.sh, on a throwaway card): newgame to the Quest garage, SYSTEM,
